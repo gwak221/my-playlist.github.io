@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700&display=swap');
+
+ 
+*{
+    text-align: center; 
+    font-family: 'Nanum Gothic', sans-serif;
+    }
+
+.artist-name {
+    font-size: 20px;
+background-color: #2F4F4F;
+color: whitesmoke;
+}
+
+h1{
+    color: #2F4F4F;
+    background-color: #FFB6C1;
+    font-size: 44px;
+    font-weight: 700;
+}
+
+.subtitle {
+    font-size: 25px;
+}
+
+div{
+    color: #2F4F4F;
+    font-size: 20px;
+    font-weight: 700;
+    padding: 10px;
+}
+
+/* .p1 {
+    background-color: #2F4F4F;
+    padding: 10px;
+}
+
+.p2 {
+    background-color: #596466;
+}
+
+.p3 {
+    background-color: #82787D;
+}
+
+.p4{
+    background-color: #AC8D83;
+}
+
+.p5 {
+    background-color: #D5A1AA;
+}
+
+.p6 {
+    background-color: lightpink; 
+}*/
+li {
+    list-style-image: url(good1.png);
+    list-style-position: inside;
+}
+/* 핑크 그라데이션 표현 */
+.li1 {
+    background-color: #FFB6C1;
+}
+
+
+.li2 {
+    background-color: #FFC8D0;
+}
+
+.li3 {
+    background-color: #ffdbe0;
+}
+/* 포인트 */
+.accent1 {
+    background-color: #FFB6C1;
+    color: azure;
+    font-weight: 400;
+    font-size: 24px;
+}
+
+.accent2 {
+    background-color: plum;
+    color: whitesmoke;
+    font-size: 20px;
+    font-weight: 400;
+}
+/* 표 */
+table, th, td {
+    border: 2px solid pink;
+}
+
+table{
+    border-collapse: collapse;
+    width: 100%;
+}
+
+td, th {
+    padding: 10px;
+    text-align: start;
+}
+
+tr:hover {
+    background-color: floralwhite;
+}
+/* 스트리밍 버튼 */
+.listen-btn:hover {
+    background-color: #2F4F4F;
+    color: #FFB6C1;
+
+}
+
+.listen-btn {
+    font-size: 36px;
+}

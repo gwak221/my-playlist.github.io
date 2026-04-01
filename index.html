@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>4조 앨범 소개</title>
+
+    <style>
+        /* 여기서부터 자유롭게 코딩을 시작하세요! */
+        /* (강사님이 주신 필수 색상 2개 잊지 마세요!) */
+
+        * {
+            margin: 0;
+            padding: 0;
+            /* 테두리 두께를 크기에 포함시키는 마법의 속성 (나중에 배웁니다!) */
+            box-sizing: border-box;
+        }
+
+        body {
+            /* 0. 배경색과 기본 폰트 설정, 전체 여백 */
+            padding: 20px;
+        }
+
+        /* 1. 타이포그래피 (h1, h2, .artist-name 등) 폰트, 색상, 크기, 정렬 */
+
+
+        /* 2. 가사 영역 (.lyrics-box) 및 하이라이트 글자(.highlight) 강조 */
+
+
+        /* 3. 목록(#charm-list) 불릿 기호 지우고 예쁘게 꾸미기 */
+
+
+        /* 4. 표(#track-table) 한 줄 테두리(border-collapse), 패딩, 짝수줄 배경색(:nth-child) */
+
+
+        /* 5. 버튼(.listen-btn) 꾸미고 호버(:hover) 효과 넣기 */
+    </style>
+</head>
+
+<body>
+    <header id="album-header">
+        <p class="artist-name">곽태호</p>
+        <h1>EP 4조 </h1>
+        <p class="subtitle">다채로운 매력으로 가득 찬 플레이리스트</p>
+    </header>
+
+    <section class="lyrics-section">
+        <h2>🎵 가수 추천</h2>
+        <div class="lyrics-box">
+            <p class="p1">10cm</p>
+            <p class="p2">포지션</p>
+            <p class="p3">이무진</p>
+            <p class="p4">리쌍</p>
+            <p class="p5">d4vd</p>
+            <p class="p6">빅나티</p>
+        </div>
+    </section>
+
+    <section class="info-section">
+        <h2>✨ 입덕 포인트</h2>
+        <ul id="charm-list">
+            <li class="li1">트랜디 하면서도 올드한 느낌!</li>
+            <li class="li2">각자 따로 노는 것 같지만 <span class="accent2">은근</span> 잘 어울리는 노래</li>
+            <li class="li3"><span class="accent1">각자의 개성</span>이 있는 노래 스타일</li>
+        </ul>
+    </section>
+
+    <section class="track-section">
+        <h2>🎧 추천 플레이리스트</h2>
+        <table id="track-table">
+            <thead>
+                <tr>
+                    <th>Track</th>
+                    <th>곡명</th>
+                    <th>Play Time</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>01</td>
+                    <td>부동의 첫사랑</td>
+                    <td>4:27</td>
+                </tr>
+                <tr>
+                    <td>02</td>
+                    <td>하루</td>
+                    <td>5:20</td>
+                </tr>
+                <tr>
+                    <td>03</td>
+                    <td>에피소드</td>
+                    <td>3:26</td>
+                </tr>
+                <tr>
+                    <td>04</td>
+                    <td>광대</td>
+                    <td>3:47</td>
+                </tr>
+                <tr>
+                    <td>05</td>
+                    <td>here with me</td>
+                    <td>3:42</td>
+                </tr>
+                <tr>
+                    <td>06</td>
+                    <td>lovey dovey</td>
+                    <td>3:40</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <footer id="album-footer">
+        <button class="listen-btn">전곡 스트리밍하러 가기</button>
+    </footer>
+</body>
+
+</html>
